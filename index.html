@@ -97,15 +97,26 @@ h1 {
 ">
 📷
     </a>
-    <section id="galeria" style="
+    <style>
+#galeria {
+    display: none;
+}
+
+#galeria:target {
+    display: block;
     min-height: 100vh;
-    margin-top: 100px;
-    padding-top: 60px;
-    border-top: 3px solid gold;
-    scroll-margin-top: 20px;
-">
+    padding: 60px 20px;
+}
+</style>
+
+<section id="galeria">
     <h2>📸 GALERIA WIELKIEJ BAGIETY</h2>
-    <p>Nasze arcydzieła piekarnicze.</p>
-    </section>
+
+    <p>Witamy w naszej galerii!</p>
+
+    <p>Dokumentacja największych osiągnięć piekarniczych.</p>
+
+    <a href="#">⬅ POWRÓT NA STRONĘ GŁÓWNĄ</a>
+</section>
 </body>
 </html>
